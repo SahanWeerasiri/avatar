@@ -433,6 +433,9 @@ class AvatarWindow(QWidget):
         size_menu.addAction("Large (210px)").triggered.connect(lambda: (debug_log("MENU", "Size selected: 210px"), self.change_size(210)))
 
         menu.addSeparator()
+        act_hide = menu.addAction("🙈 Hide to Top Bar")
+        act_hide.triggered.connect(lambda: (debug_log("MENU", "Selected: Hide to Top Bar"), self.hide()))
+
         act_quit = menu.addAction("❌ Quit Avatar")
         act_quit.triggered.connect(lambda: (debug_log("MENU", "Selected: Quit Avatar"), QApplication.instance().quit()))
 
